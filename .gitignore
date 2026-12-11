@@ -55,4 +55,5 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
-/Source/.vs/IMusUsbTest
+*.vs/
+
